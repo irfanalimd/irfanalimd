@@ -1,6 +1,6 @@
-<!-- Edit TEMPLATE.md and profile.json, not README.md. README.md and assets/ are regenerated daily by .github/workflows/update-readme.yml · last run 30 Nov 2026 -->
+<!-- Edit TEMPLATE.md and profile.json, not README.md. README.md and assets/ are regenerated daily by .github/workflows/update-readme.yml · last run 02 Dec 2026 -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="792 commits, 638 in the past year, 48-day streak, 44 pull requests, 50 public repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="793 commits, 639 in the past year, 50-day streak, 44 pull requests, 50 public repos."></picture>
 
 ### Projects
 
